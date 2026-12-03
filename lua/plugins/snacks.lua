@@ -1,8 +1,19 @@
 return {
-  "snacks.nvim",
+  "folke/snacks.nvim",
   opts = {
     image = {
       enabled = true,
+    },
+    picker = {
+      sources = {
+        explorer = {
+          layout = {
+            layout = {
+              position = "right",
+            },
+          },
+        },
+      },
     },
   },
 }
